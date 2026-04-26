@@ -8,10 +8,11 @@ export function Splash() {
           weekplanner
         </p>
 
-        <h1 className="text-4xl font-semibold tracking-tight text-gray-900 mb-4 leading-tight">
-          A weekly planning ritual.
-          <br />
-          That actually compounds.
+        <h1
+          className="font-serif text-[44px] font-semibold tracking-tight text-gray-900 mb-4 leading-[1.05] text-balance"
+          style={{ fontVariationSettings: '"opsz" 96, "SOFT" 50' }}
+        >
+          A weekly planning ritual. That actually compounds.
         </h1>
 
         <p className="text-[15px] text-gray-600 leading-relaxed mb-10">

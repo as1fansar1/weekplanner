@@ -44,7 +44,7 @@ export function Dashboard({ habits, thisWeek, allWeeks }: Props) {
             })}
           </span>
         </div>
-        <h1 className="text-[28px] font-semibold tracking-tight text-gray-900 mb-2 leading-tight">
+        <h1 className="font-serif text-[32px] font-semibold tracking-tight text-gray-900 mb-2 leading-[1.1] text-balance">
           {greeting.headline}
         </h1>
         <p className="text-[15px] text-gray-600">{greeting.subline}</p>
