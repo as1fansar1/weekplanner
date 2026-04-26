@@ -144,7 +144,7 @@ export function OnboardingFlow() {
               disabled={saving}
               className="w-full bg-gray-900 hover:bg-gray-800 disabled:bg-gray-300 text-white font-medium px-6 py-3 rounded-lg transition-colors text-[14px] mb-3"
             >
-              {saving ? "Setting up..." : "Start using quarterplan"}
+              {saving ? "Setting up..." : "Start using weekplanner"}
             </button>
 
             <button

@@ -8,7 +8,7 @@ export function TopBar({ identity }: { identity?: string | null }) {
         href="/dashboard"
         className="text-[15px] font-semibold tracking-tight text-gray-900 hover:text-gray-600 transition-colors"
       >
-        quarterplan
+        weekplanner
       </Link>
 
       {identity && (

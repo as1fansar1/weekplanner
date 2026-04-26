@@ -13,8 +13,8 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "quarterplan",
-  description: "Personal quarterly planning",
+  title: "weekplanner",
+  description: "A weekly planning ritual that compounds.",
 };
 
 export default function RootLayout({

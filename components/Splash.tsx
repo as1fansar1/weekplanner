@@ -5,7 +5,7 @@ export function Splash() {
     <main className="min-h-screen bg-[#fafaf8] flex items-center justify-center px-6">
       <div className="max-w-md w-full text-center">
         <p className="text-[11px] uppercase tracking-[0.2em] text-gray-400 font-mono mb-4">
-          quarterplan
+          weekplanner
         </p>
 
         <h1 className="text-4xl font-semibold tracking-tight text-gray-900 mb-4 leading-tight">
